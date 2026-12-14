@@ -1,0 +1,10 @@
+.env
+config/providers.yaml
+runtime/
+ui/html/
+.venv/
+**/__pycache__/
+*.pyc
+*.pyo
+*.bak*
+.DS_Store

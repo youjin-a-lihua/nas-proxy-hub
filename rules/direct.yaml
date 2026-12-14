@@ -1,0 +1,158 @@
+cn_public:
+  - DOMAIN-SUFFIX,gov.cn,DIRECT
+  - DOMAIN-SUFFIX,edu.cn,DIRECT
+  - DOMAIN-SUFFIX,ac.cn,DIRECT
+  - DOMAIN-SUFFIX,org.cn,DIRECT
+  - DOMAIN-SUFFIX,mil.cn,DIRECT
+
+google_direct:
+  - DOMAIN-SUFFIX,dl.google.com,DIRECT
+  - DOMAIN,safebrowsing.googleapis.com,DIRECT
+  - DOMAIN,safebrowsing.googleapis-cn.com,DIRECT
+  - DOMAIN,safebrowsing.clients.google.com,DIRECT
+  - DOMAIN,safebrowsing-cache.google.com,DIRECT
+
+apple_direct:
+  - DOMAIN-SUFFIX,push.apple.com,Apple Push
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net,Apple Push
+  - DOMAIN-SUFFIX,apple.com,DIRECT
+  - DOMAIN-SUFFIX,icloud.com,DIRECT
+  - DOMAIN-SUFFIX,icloud-content.com,DIRECT
+  - DOMAIN-SUFFIX,cdn-apple.com,DIRECT
+  - DOMAIN-SUFFIX,aaplimg.com,DIRECT
+  - DOMAIN-SUFFIX,apple-dns.net,DIRECT
+  - IP-CIDR,17.0.0.0/8,DIRECT,no-resolve
+
+windows_direct:
+  - DOMAIN-SUFFIX,windowsupdate.com,DIRECT
+  - DOMAIN-SUFFIX,update.microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,delivery.mp.microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,definitionupdates.microsoft.com,DIRECT
+  - DOMAIN-SUFFIX,msftconnecttest.com,DIRECT
+  - DOMAIN-SUFFIX,msftncsi.com,DIRECT
+
+games_direct:
+  - DOMAIN-SUFFIX,xbox.com,DIRECT
+  - DOMAIN-SUFFIX,xboxlive.com,DIRECT
+  - DOMAIN-SUFFIX,xboxservices.com,DIRECT
+  - DOMAIN-SUFFIX,xboxab.com,DIRECT
+  - DOMAIN-SUFFIX,playstation.com,DIRECT
+  - DOMAIN-SUFFIX,playstation.net,DIRECT
+  - DOMAIN-SUFFIX,sonyentertainmentnetwork.com,DIRECT
+  - DOMAIN-SUFFIX,nintendo.com,DIRECT
+  - DOMAIN-SUFFIX,nintendo.net,DIRECT
+  - DOMAIN-SUFFIX,battle.net,DIRECT
+  - DOMAIN-SUFFIX,battlenet.com,DIRECT
+  - DOMAIN-SUFFIX,battlenet.com.cn,DIRECT
+  - DOMAIN-SUFFIX,blizzard.com,DIRECT
+  - DOMAIN-SUFFIX,blizzard.net,DIRECT
+  - DOMAIN-SUFFIX,blizzard.cn,DIRECT
+  - DOMAIN-SUFFIX,riotgames.com,DIRECT
+  - DOMAIN-SUFFIX,riotcdn.net,DIRECT
+  - DOMAIN-SUFFIX,playvalorant.com,DIRECT
+  - DOMAIN-SUFFIX,valorant-api.com,DIRECT
+  - DOMAIN-SUFFIX,leagueoflegends.com,DIRECT
+  - DOMAIN-SUFFIX,ea.com,DIRECT
+  - DOMAIN-SUFFIX,origin.com,DIRECT
+  - DOMAIN-SUFFIX,eaassets-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,eaassets-a.akamaized.net,DIRECT
+  - DOMAIN-SUFFIX,blzddist1-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,blzddist2-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,blzddist3-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,epicgames.com,DIRECT
+  - DOMAIN-SUFFIX,epicgames.dev,DIRECT
+  - DOMAIN-SUFFIX,epicgamescdn.com,DIRECT
+  - DOMAIN-SUFFIX,epicgames-download1.akamaized.net,DIRECT
+  - DOMAIN-SUFFIX,epicgames-download.akamaized.net,DIRECT
+  - DOMAIN-SUFFIX,unrealengine.com,DIRECT
+  - DOMAIN-SUFFIX,steamcontent.com,DIRECT
+  - DOMAIN-SUFFIX,steamstatic.com,DIRECT
+  - DOMAIN-SUFFIX,steamcdn-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net,DIRECT
+  - DOMAIN-SUFFIX,steampowered.com,DIRECT
+  - DOMAIN-SUFFIX,steamgames.com,DIRECT
+  - DOMAIN-SUFFIX,steamserver.net,DIRECT
+  - DOMAIN-SUFFIX,gog.com,DIRECT
+  - DOMAIN-SUFFIX,gog-statics.com,DIRECT
+  - DOMAIN-SUFFIX,gogcdn.net,DIRECT
+  - DOMAIN-SUFFIX,ubi.com,DIRECT
+  - DOMAIN-SUFFIX,ubisoft.com,DIRECT
+  - DOMAIN-SUFFIX,ubisoftconnect.com,DIRECT
+  - DOMAIN-SUFFIX,ubisoftinc.com,DIRECT
+  - DOMAIN-SUFFIX,rockstargames.com,DIRECT
+  - DOMAIN-SUFFIX,pubg.com,DIRECT
+  - DOMAIN-SUFFIX,pubgcorp.com,DIRECT
+  - DOMAIN-SUFFIX,krafton.com,DIRECT
+  - DOMAIN-SUFFIX,callofduty.com,DIRECT
+  - DOMAIN-SUFFIX,activision.com,DIRECT
+  - DOMAIN-SUFFIX,apexlegends.com,DIRECT
+  - DOMAIN-SUFFIX,warthunder.com,DIRECT
+  - DOMAIN-SUFFIX,gaijin.net,DIRECT
+  - DOMAIN-SUFFIX,wargaming.net,DIRECT
+  - DOMAIN-SUFFIX,bethesda.net,DIRECT
+  - DOMAIN-SUFFIX,2k.com,DIRECT
+  - DOMAIN-SUFFIX,warframe.com,DIRECT
+  - DOMAIN-SUFFIX,pathofexile.com,DIRECT
+  - DOMAIN-SUFFIX,worldofwarcraft.com,DIRECT
+  - DOMAIN-SUFFIX,hoyoverse.com,DIRECT
+  - DOMAIN-SUFFIX,mihoyo.com,DIRECT
+  - DOMAIN-SUFFIX,yuanshen.com,DIRECT
+  - DOMAIN-SUFFIX,wanmei.com,DIRECT
+  - DOMAIN-SUFFIX,leigod.com,DIRECT
+  - DOMAIN-SUFFIX,xunyou.com,DIRECT
+  - DOMAIN-SUFFIX,npgame.com,DIRECT
+  - DST-PORT,3074,DIRECT
+  - DST-PORT,3478-3480,DIRECT
+  - DST-PORT,3659,DIRECT
+  - DST-PORT,27000-27050,DIRECT
+  - DST-PORT,4380,DIRECT
+
+cn_apps:
+  - DOMAIN-SUFFIX,bilibili.com,Bilibili
+  - DOMAIN-SUFFIX,hdslb.com,Bilibili
+  - DOMAIN-SUFFIX,bilivideo.com,Bilibili
+  - DOMAIN-SUFFIX,acgvideo.com,Bilibili
+  - DOMAIN-SUFFIX,douyin.com,DIRECT
+  - DOMAIN-SUFFIX,douyinvod.com,DIRECT
+  - DOMAIN-SUFFIX,ixigua.com,DIRECT
+  - DOMAIN-SUFFIX,bytedance.com,DIRECT
+  - DOMAIN-SUFFIX,bytecdn.cn,DIRECT
+  - DOMAIN-SUFFIX,aliyuncs.com,DIRECT
+  - DOMAIN-SUFFIX,myqcloud.com,DIRECT
+  - DOMAIN-SUFFIX,qcloud.com,DIRECT
+  - DOMAIN-SUFFIX,tencentcloudapi.com,DIRECT
+  - DOMAIN-SUFFIX,qq.com,DIRECT
+  - DOMAIN-SUFFIX,gtimg.com,DIRECT
+  - DOMAIN-SUFFIX,baidu.com,DIRECT
+  - DOMAIN-SUFFIX,bdstatic.com,DIRECT
+  - DOMAIN-SUFFIX,taobao.com,DIRECT
+  - DOMAIN-SUFFIX,tmall.com,DIRECT
+  - DOMAIN-SUFFIX,alicdn.com,DIRECT
+  - DOMAIN-SUFFIX,alipay.com,DIRECT
+  - DOMAIN-SUFFIX,jd.com,DIRECT
+  - DOMAIN-SUFFIX,163.com,DIRECT
+  - DOMAIN-SUFFIX,126.net,DIRECT
+  - DOMAIN-SUFFIX,netease.com,DIRECT
+  - DOMAIN-SUFFIX,kuaishou.com,DIRECT
+  - DOMAIN-SUFFIX,iqiyi.com,DIRECT
+  - DOMAIN-SUFFIX,youku.com,DIRECT
+  - DOMAIN-SUFFIX,didiglobal.com,DIRECT
+  - DOMAIN-SUFFIX,servicewechat.com,DIRECT
+  - DOMAIN-SUFFIX,wechat.com,DIRECT
+  - DOMAIN-SUFFIX,wechatpay.com,DIRECT
+  - DOMAIN-SUFFIX,xiaoheihe.cn,DIRECT
+  - DOMAIN-SUFFIX,xiaoheihe.com,DIRECT
+  - DOMAIN-SUFFIX,heybox.com,DIRECT
+  - DOMAIN-SUFFIX,max-c.com,DIRECT
+  - DOMAIN-SUFFIX,weibo.com,DIRECT
+  - DOMAIN-SUFFIX,zhihu.com,DIRECT
+  - DOMAIN-SUFFIX,xiaohongshu.com,DIRECT
+  - DOMAIN-SUFFIX,meituan.com,DIRECT
+  - DOMAIN-SUFFIX,amap.com,DIRECT
+  - DOMAIN-SUFFIX,autonavi.com,DIRECT
+
+pt_direct:
+  - DOMAIN-KEYWORD,announce,DIRECT
+  - DOMAIN-KEYWORD,chdbits,DIRECT
+  - DOMAIN-KEYWORD,m-team,DIRECT
+  - DOMAIN-KEYWORD,torrent,DIRECT

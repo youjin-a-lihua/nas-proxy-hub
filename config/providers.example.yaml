@@ -1,0 +1,73 @@
+# ==========================================
+# 机场订阅与角色声明模板
+# 复制为 config/providers.yaml 后填入你的真实订阅链接
+# 新增或删减订阅只需编辑本文件并重新执行 --render 或重启服务
+# ==========================================
+
+# 1. 同节点额度池（共用同一批线路，按剩余流量自动轮换账号）
+quota_pool_port: 7893
+quota_pool_client_label: NAS-主力池
+
+quota_pool:
+  - id: pool1
+    label: 主力1
+    url: https://sub.example.com/api/v1/client/subscribe?token=REPLACE_ME_1
+    prefix: "M1 "
+    node_filter: "(新加坡|日本)"
+    bench_filter: "新加坡"
+    shared: false
+
+  - id: pool2
+    label: 主力2
+    url: https://sub.example.com/api/v1/client/subscribe?token=REPLACE_ME_2
+    prefix: ""
+    node_filter: "(新加坡|日本)"
+    bench_filter: "新加坡"
+    shared: false
+
+  - id: pool3
+    label: 主力3
+    url: https://sub.example.com/api/v1/client/subscribe?token=REPLACE_ME_3
+    prefix: "M3 "
+    node_filter: "(新加坡|日本)"
+    bench_filter: "新加坡"
+    shared: false
+
+# 2. 独立异构兜底机场（与额度池相互独立，作为节点/线路故障时的备份）
+backups:
+  - id: backup1
+    label: 备用1
+    url: https://backup.example.com/config/REPLACE_ME_BACKUP
+    shared: true
+    exclude_filter: "(官网|MITM|BETA|剩余流量|套餐到期)"
+    port: 7892
+    client_label: NAS-备用1
+
+# 3. 干净出口机场（用于 Google / Gemini / OpenAI / Claude 等对 IP 纯净度敏感的服务）
+clean_ai:
+  id: clean
+  label: 干净出口
+  url: https://clean.example.com/api/v1/client/subscribe?token=REPLACE_ME_CLEAN
+  shared: false
+  exclude_filter: "(剩余流量|距离下次重置|套餐到期)"
+  port: 7891
+  client_label: NAS-干净出口
+  google_regions:
+    - name: HK
+      filter: "香港"
+  ai_regions:
+    # 避开香港 IP，防止 OpenAI / Claude 地区风控
+    - name: SG
+      filter: "(狮城|新加坡)"
+    - name: JP
+      filter: "日本"
+    - name: US
+      filter: "美国"
+  fallback_provider: backup1
+
+# 4. 客户端额外地区快切口（映射为客户端 PROXY 里的快捷节点）
+extra_listeners:
+  - name: region_jp
+    port: 7895
+    proxy: JP自动
+    client_label: NAS-日本

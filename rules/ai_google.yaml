@@ -1,0 +1,71 @@
+clean_ai:
+  - DOMAIN-SUFFIX,anthropic.com,OpenAI
+  - DOMAIN-SUFFIX,claude.ai,OpenAI
+  - DOMAIN-SUFFIX,claude.com,OpenAI
+  - DOMAIN-SUFFIX,claudeusercontent.com,OpenAI
+  - DOMAIN-SUFFIX,openai.com,OpenAI
+  - DOMAIN-SUFFIX,chatgpt.com,OpenAI
+  - DOMAIN-SUFFIX,oaistatic.com,OpenAI
+  - DOMAIN-SUFFIX,oaiusercontent.com,OpenAI
+  - DOMAIN-SUFFIX,sora.com,OpenAI
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net,OpenAI
+  - DOMAIN-SUFFIX,grok.com,OpenAI
+  - DOMAIN-SUFFIX,x.ai,OpenAI
+  - DOMAIN-SUFFIX,perplexity.ai,OpenAI
+  - DOMAIN-SUFFIX,cursor.sh,OpenAI
+  - DOMAIN-SUFFIX,cursor.com,OpenAI
+
+google_core:
+  - DOMAIN-SUFFIX,gemini.google.com,Google
+  - DOMAIN-SUFFIX,aistudio.google.com,Google
+  - DOMAIN-SUFFIX,notebooklm.google.com,Google
+  - DOMAIN-SUFFIX,generativelanguage.googleapis.com,Google
+  - DOMAIN-SUFFIX,cloudcode-pa.googleapis.com,Google
+  - DOMAIN-SUFFIX,daily-cloudcode-pa.sandbox.googleapis.com,Google
+  - DOMAIN-SUFFIX,cloudaicompanion.googleapis.com,Google
+  - DOMAIN-SUFFIX,antigravity.google,Google
+  - DOMAIN-SUFFIX,antigravity-unleash.goog,Google
+  - DOMAIN-SUFFIX,accounts.google.com,Google
+  - DOMAIN-SUFFIX,oauth2.googleapis.com,Google
+  - DOMAIN-SUFFIX,www.googleapis.com,Google
+  - DOMAIN-SUFFIX,deepmind.com,Google
+  - DOMAIN-SUFFIX,deepmind.google,Google
+  - DOMAIN-SUFFIX,ai.google,Google
+  - DOMAIN-SUFFIX,google.com,Google
+  - DOMAIN-SUFFIX,google.com.hk,Google
+  - DOMAIN-SUFFIX,googleapis.com,Google
+  - DOMAIN-SUFFIX,googleapis.cn,Google
+  - DOMAIN-SUFFIX,gstatic.com,Google
+  - DOMAIN-SUFFIX,gmail.com,Google
+  - DOMAIN-SUFFIX,googlemail.com,Google
+  - DOMAIN-SUFFIX,withgoogle.com,Google
+  - DOMAIN-SUFFIX,google.cn,Google
+
+google_bulk_and_ads:
+  - DOMAIN-SUFFIX,gvt1.com,Proxies
+  - DOMAIN-SUFFIX,gvt2.com,Proxies
+  - DOMAIN-SUFFIX,dl-ssl.google.com,Proxies
+  - DOMAIN-SUFFIX,update.googleapis.com,Proxies
+  - DOMAIN-SUFFIX,android.clients.google.com,Proxies
+  - DOMAIN-SUFFIX,play.googleapis.com,Proxies
+  - DOMAIN-SUFFIX,drive.google.com,Proxies
+  - DOMAIN-SUFFIX,photos.google.com,Proxies
+  - DOMAIN-SUFFIX,googleusercontent.com,Proxies
+  - DOMAIN-SUFFIX,ggpht.com,Proxies
+  - DOMAIN-SUFFIX,googlesyndication.com,Proxies
+  - DOMAIN-SUFFIX,googleadservices.com,Proxies
+  - DOMAIN-SUFFIX,google-analytics.com,Proxies
+  - DOMAIN-SUFFIX,googletagmanager.com,Proxies
+  - DOMAIN-SUFFIX,doubleclick.net,Proxies
+
+# YouTube 必须排在 DOMAIN-KEYWORD,google,Google 之前，避免 googlevideo 被遮蔽
+youtube:
+  - DOMAIN-SUFFIX,youtube.com,YouTube
+  - DOMAIN-SUFFIX,youtu.be,YouTube
+  - DOMAIN-SUFFIX,youtube-nocookie.com,YouTube
+  - DOMAIN-SUFFIX,ytimg.com,YouTube
+  - DOMAIN-SUFFIX,googlevideo.com,YouTube
+  - DOMAIN-KEYWORD,googlevideo,YouTube
+  - DOMAIN-KEYWORD,youtube,YouTube
+  - DOMAIN-KEYWORD,google,Google
+  - DOMAIN-KEYWORD,gstatic,Google
